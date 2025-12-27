@@ -1,0 +1,43 @@
+/* Center everything */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: black;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+  text-align: center;
+}
+
+/* Emoji */
+.container span {
+  font-size: 120px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Button */
+button {
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border: 2px solid black;
+  background-color: white;
+  color: black;
+  transition: background-color 0.3s, color 0.3s, border 0.3s;
+}
+
+/* Dark mode */
+.dark {
+  background-color: black;
+  color: white;
+}
+
+/* Button in dark mode */
+.dark button {
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+}
